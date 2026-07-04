@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#070604" />
+  <title>Takahiro & Moka Wedding Countdown</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage" aria-label="Wedding countdown">
+    <img class="photo" src="background.jpeg" alt="Takahiro and Moka" />
+    <div class="shade"></div>
+    <canvas id="effects" aria-hidden="true"></canvas>
+
+    <header class="hero-title">
+      <div class="eyebrow">WEDDING COUNTDOWN</div>
+      <h1>Takahiro &amp; Moka</h1>
+    </header>
+
+    <section class="countdown" aria-live="polite">
+      <div class="unit">
+        <span id="days" class="number">00</span>
+        <span class="label">DAYS</span>
+      </div>
+      <div class="divider"></div>
+      <div class="unit">
+        <span id="hours" class="number">00</span>
+        <span class="label">HOURS</span>
+      </div>
+      <div class="divider"></div>
+      <div class="unit">
+        <span id="minutes" class="number">00</span>
+        <span class="label">MINUTES</span>
+      </div>
+      <div class="divider"></div>
+      <div class="unit">
+        <span id="seconds" class="number">00</span>
+        <span class="label">SECONDS</span>
+      </div>
+    </section>
+
+    <footer class="footer-text">
+      <div class="date">2026.8.8</div>
+      <div class="ornament"><span></span><i>✣</i><span></span></div>
+      <div class="venue">心斎橋セントグレースヴィラ</div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
